@@ -1,0 +1,24 @@
+{
+  "name": "orpc-input-openapi-typesafety",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@orpc/client": "^1.9.3",
+    "@orpc/contract": "^1.9.3",
+    "@orpc/openapi-client": "^1.9.3",
+    "srvx": "^0.8.16",
+    "zod": "^4.1.12"
+  }
+}
